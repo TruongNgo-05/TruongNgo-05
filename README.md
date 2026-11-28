@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Xin_chào,_TruongNgo-000000?style=for-the-badge&logo=starship&logoColor=white" />
 
   <h1>🌌 Chào mừng đến với thế giới của tôi!</h1>
-  <h3>Lập trình viên Java Backend | Spring Boot</h3>
+  <h3>Full Stack Developer | Java Spring Boot | ReactJS</h3>
 
   <br>
 
@@ -16,12 +16,12 @@
 
 ### 👨‍💻 Giới thiệu bản thân
 
-- 🎯 **Định hướng hiện tại:** Phát triển hệ thống Backend với Java Spring Boot, REST API và xác thực JWT.
-- 📚 **Đang tìm hiểu:** System Design, Docker và tối ưu hiệu năng Backend.
-- 🤝 **Sẵn sàng hợp tác:** Các dự án Backend hoặc Fullstack sử dụng Java và React.
-- 🚀 **Mục tiêu:** Trở thành Java Backend Developer chuyên nghiệp, xây dựng những hệ thống có khả năng mở rộng và vận hành ổn định.
+- 🎯 **Định hướng hiện tại:** Phát triển ứng dụng Full Stack với Java Spring Boot và ReactJS.
+- 📚 **Đang tìm hiểu:** System Design, Docker, tối ưu hiệu năng Backend và phát triển giao diện Frontend.
+- 🤝 **Sẵn sàng hợp tác:** Các dự án Full Stack sử dụng Java, Spring Boot, ReactJS và MySQL.
+- 🚀 **Mục tiêu nghề nghiệp:** Trở thành Full Stack Developer chuyên nghiệp, có khả năng phát triển toàn diện từ Backend đến Frontend.
 
-💡 Tôi yêu thích việc xây dựng hệ thống, tối ưu kiến trúc Backend và viết mã nguồn sạch, dễ bảo trì.
+💡 Tôi yêu thích việc xây dựng các ứng dụng hoàn chỉnh, thiết kế hệ thống, tối ưu hiệu năng và tạo ra những sản phẩm có trải nghiệm người dùng tốt.
 
 ---
 
@@ -64,7 +64,6 @@
 <br><br>
 
 <!-- Backend Concepts -->
-<img src="https://img.shields.io/badge/JWT-Authentication-black?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/REST_API-Design-blue?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/JPA-Hibernate-orange?style=for-the-badge"/>
 
@@ -99,7 +98,9 @@
 ### 🔧 Công cụ & Hệ sinh thái
 
 <div align="center">
+
   <img src="https://skillicons.dev/icons?i=java,spring,react,js,html,css,mysql,git,github,docker&perline=6" />
+
 </div>
 
 ---
@@ -123,22 +124,43 @@
 ### 🐍 Hành trình đóng góp trên GitHub
 
 <div align="center">
+
   <img src="https://raw.githubusercontent.com/TruongNgo-05/TruongNgo-05/output/github-contribution-grid-snake.svg" />
+
+</div>
+
+---
+
+### 🌟 Blog cá nhân
+
+<div align="center">
+
+  <h3>💻 Chia sẻ kiến thức và hành trình lập trình cùng JLer</h3>
+
+  <p>
+    Nơi tôi chia sẻ kiến thức công nghệ, kinh nghiệm lập trình,
+    các dự án cá nhân và hành trình phát triển bản thân.
+  </p>
+
+  <a href="https://blog.jler.id.vn/">
+    <img src="https://img.shields.io/badge/Truy_cập_Blog_JLer-FFD700?style=for-the-badge&logo=hashnode&logoColor=black"/>
+  </a>
+
+  <br><br>
+
+  <a href="https://blog.jler.id.vn/">
+    https://blog.jler.id.vn/
+  </a>
+
 </div>
 
 ---
 
 <div align="center">
 
-  <h3>🌟 Cảm ơn bạn đã ghé thăm GitHub của tôi!</h3>
+  <h3>🌌 Cảm ơn bạn đã ghé thăm GitHub của tôi!</h3>
 
-  <p>Hãy cùng nhau học hỏi, chia sẻ và phát triển!</p>
-
-  <a href="https://blog.jler.id.vn/">
-    <img src="https://img.shields.io/badge/Khám_phá_Blog_JLer-FFD700?style=for-the-badge&logo=hashnode&logoColor=black"/>
-  </a>
-
-  <br><br>
+  <p>Không ngừng học hỏi – Không ngừng sáng tạo – Không ngừng phát triển 🚀</p>
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 
